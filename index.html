@@ -4,1018 +4,212 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI 시대, 책에서 답을 찾습니다 — Hani Han Archive</title>
-<meta name="description" content="AI가 일정도 사진도 대신해 주는 시대에, 우리는 왜 여전히 몸으로 떠날까요. 고전 문학부터 현대 인지과학, 화가 김물길의 아트로드까지 — 62개 기록에서 찾은 여행의 이유를 담은 아카이브.">
+<meta name="description" content="AI가 일정도 사진도 대신해 주는 시대에, 우리는 왜 여전히 책을 읽고 몸으로 떠나고 사람을 만날까요. 두 개의 질문으로 시작한 개인 읽기 아카이브.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI 시대, 책에서 답을 찾습니다 — Hani Han Archive">
-<meta property="og:description" content="책과 그림에서 뽑은 62개 기록. 여행이 던지는 6가지 질문과 3가지 앎의 양식으로 읽는 여행의 이유.">
+<meta property="og:description" content="여행의 이유, 그리고 연결의 이유. 책에서 길어 올린 두 개의 질문 아카이브.">
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root{
-    --sand:#F7F3EB;
-    --sand-2:#EFE9DC;
-    --paper:#FFFFFF;
-    --navy:#1C2B39;
-    --navy-2:#3D4D5C;
-    --navy-3:#75828C;
-    --clay:#B35C3E;
-    --clay-d:#96452C;
-    --sage:#4D6B57;
-    --hair:#D9D0BE;
-    --hair-2:#E9E2D4;
-    --serif:'Gowun Batang', 'Cormorant Garamond', serif;
-    --display:'Cormorant Garamond', 'Gowun Batang', serif;
-    --sans:'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', sans-serif;
+    --bg:#FFFFFF;
+    --surface:#FAFAFA;
+    --line:#E5E5E5;
+    --line-2:#EFEFEF;
+    --ink:#111111;
+    --ink-2:#555555;
+    --ink-3:#888888;
+    --sans:'Pretendard Variable', Pretendard, Inter, -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', sans-serif;
+    --display:Inter, 'Pretendard Variable', Pretendard, sans-serif;
   }
   *{ box-sizing:border-box; }
   html{ scroll-behavior:smooth; }
   body{
-    margin:0;
-    background:var(--sand);
-    color:var(--navy);
-    font-family:var(--sans);
-    font-weight:400;
-    line-height:1.75;
-    font-variant-numeric:lining-nums;
-    font-feature-settings:"lnum" 1;
-    -webkit-font-smoothing:antialiased;
-    text-rendering:optimizeLegibility;
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:var(--sans); font-weight:400; line-height:1.7;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
   }
-  a{ color:inherit; }
-  .shell{ max-width:1120px; margin:0 auto; padding:0 44px; }
+  a{ color:inherit; text-decoration:none; }
+  .shell{ max-width:1180px; margin:0 auto; padding:0 40px; }
 
-  /* ---------- masthead ---------- */
-  .masthead{
-    display:flex; justify-content:space-between; align-items:center; gap:16px;
-    padding:26px 0 16px;
-    border-bottom:1px solid var(--navy);
-    font-size:10.5px; letter-spacing:.22em; text-transform:uppercase;
+  /* ---------- top bar ---------- */
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:24px;
+    padding:30px 0 24px; border-bottom:1px solid var(--line);
   }
-  .brand{ display:flex; align-items:baseline; gap:12px; }
-  .brand b{ font-weight:600; letter-spacing:.3em; }
-  .brand span{ color:var(--clay-d); letter-spacing:.22em; }
-  .mast-meta{ color:var(--navy-3); letter-spacing:.16em; }
-  .mast-meta i{ font-style:normal; color:var(--hair); margin:0 8px; }
+  .brand{ font-family:var(--display); font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; font-weight:500; white-space:nowrap; }
+  .brand span{ color:var(--ink-3); font-weight:300; margin:0 6px; }
+  .nav{ display:flex; align-items:center; gap:30px; }
+  .nav a{
+    font-family:var(--display); font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3);
+    transition:color .15s ease;
+  }
+  .nav a:hover{ color:var(--ink); }
+  .nav .dot{ width:5px; height:5px; border-radius:50%; background:var(--ink); display:inline-block; }
 
   /* ---------- hero ---------- */
-  .hero{
-    display:grid; grid-template-columns:1.22fr .78fr; gap:70px;
-    padding:78px 0 66px;
-    border-bottom:1px solid var(--hair);
-  }
-  .eyebrow{
-    display:flex; align-items:center; gap:12px;
-    font-size:10.5px; letter-spacing:.26em; text-transform:uppercase;
-    color:var(--clay-d); margin-bottom:26px;
-  }
-  .eyebrow::before{ content:''; width:34px; height:1px; background:var(--clay); display:block; }
+  .hero{ padding:96px 0 74px; }
+  .kicker{ font-family:var(--display); font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink-3); margin:0 0 30px; }
   h1{
-    font-family:var(--serif); font-weight:400;
-    font-size:clamp(36px,5.4vw,66px);
-    line-height:1.22; letter-spacing:-0.035em;
-    margin:0;
+    font-family:var(--display); font-weight:500; letter-spacing:-.045em;
+    font-size:clamp(44px,7.4vw,92px); line-height:.98; margin:0;
   }
-  h1 .line{ display:block; }
-  .hero-en{
-    font-family:var(--display); font-style:italic; font-weight:300;
-    font-size:clamp(19px,2.2vw,25px);
-    color:var(--navy-3); letter-spacing:.01em;
-    margin:22px 0 0;
+  h1 span{ display:block; }
+  .sub{
+    margin:34px 0 0; max-width:520px; font-size:14.5px; line-height:1.9;
+    color:var(--ink-2); word-break:keep-all;
   }
-  .hero-right{ padding-top:12px; border-left:1px solid var(--hair); padding-left:44px; }
-  .hero-lead{
-    margin:0; font-size:15px; line-height:2.05;
-    color:var(--navy-2); font-weight:300;
-    word-break:keep-all;
-  }
-  .hero-lead strong{ font-weight:500; color:var(--navy); }
-  .hero-meta{
-    display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px;
-    margin-top:30px; padding-top:20px; border-top:1px dotted var(--hair);
-    font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--navy-2);
-  }
-  .hero-meta span{ display:inline-flex; align-items:center; }
-  .hero-meta em{ font-style:normal; color:var(--hair); margin-left:12px; }
-  .hero-meta .live{ color:var(--clay-d); }
-  .stamp-index{ display:flex; gap:22px; margin-top:34px; }
-  .stamp{
-    display:flex; flex-direction:column; align-items:center; gap:9px;
-    width:92px; text-decoration:none;
-    transition:transform .2s ease, opacity .2s ease;
-  }
-  .stamp svg{ display:block; width:100%; height:auto; }
-  .stamp span{
-    font-size:10px; letter-spacing:.16em; color:var(--navy-3); white-space:nowrap;
-  }
-  .stamp.is-live{ color:var(--clay); }
-  .stamp.is-live:hover{ color:var(--clay-d); }
-  .stamp.is-prep{ color:var(--sage); opacity:.9; }
-  .stamp.is-prep:hover{ opacity:1; }
-  .stamp:hover{ transform:translateY(-2px); }
-  .stamp:hover span{ color:var(--navy-2); }
-  #project-01, #project-02{ scroll-margin-top:28px; }
+  .sub em{ font-style:normal; color:var(--ink); }
 
-  /* ---------- project ticket ---------- */
-  .ticket-wrap{ padding:64px 0 0; }
-  .ticket{
-    display:grid; grid-template-columns:128px 1fr;
-    background:var(--paper);
-    border:1px solid var(--hair);
-    box-shadow:0 1px 0 rgba(28,43,57,.03), 0 34px 60px -48px rgba(28,43,57,.45);
+  /* ---------- project cards ---------- */
+  .cards{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; padding:0 0 96px; }
+  .card{
+    border:1px solid var(--line); background:var(--bg); padding:26px 26px 30px;
+    display:flex; flex-direction:column; gap:22px; min-height:520px;
+    transition:border-color .2s ease, transform .2s ease;
   }
-  .stub{
-    position:relative; background:var(--sand-2);
-    border-right:1px dashed var(--hair);
-    display:flex; align-items:center; justify-content:center;
-    padding:30px 0;
+  .card:hover{ border-color:#CFCFCF; transform:translateY(-2px); }
+  .card-head{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; }
+  .card .num{ font-family:var(--display); font-size:38px; font-weight:300; letter-spacing:-.04em; line-height:1; }
+  .card .state{ font-family:var(--display); font-size:9.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-3); }
+  .card-visual{ border:1px solid var(--line-2); background:var(--surface); aspect-ratio:16/10; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .card-visual svg{ width:100%; height:100%; display:block; }
+  .card-body{ margin-top:auto; display:flex; flex-direction:column; gap:12px; }
+  .card .ko{ margin:0; font-family:var(--display); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-3); }
+  .card h2{ margin:0; font-size:clamp(26px,3.2vw,36px); font-weight:500; letter-spacing:-.035em; line-height:1.06; }
+  .card .desc{ margin:0; font-size:13px; line-height:1.8; color:var(--ink-2); word-break:keep-all; }
+  .card .desc b{ font-weight:500; color:var(--ink); }
+  .card .links{ display:flex; flex-wrap:wrap; gap:22px; padding-top:20px; border-top:1px solid var(--line-2); margin-top:4px; }
+  .card .links a{
+    font-family:var(--display); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
+    padding-bottom:2px; border-bottom:1px solid var(--ink); transition:opacity .15s ease;
   }
-  .stub::before, .stub::after{
-    content:''; position:absolute; right:-10px; width:19px; height:19px;
-    background:var(--sand); border-radius:50%;
-  }
-  .stub::before{ top:-10px; }
-  .stub::after{ bottom:-10px; }
-  .stub p{
-    writing-mode:vertical-rl; margin:0;
-    font-family:var(--serif); font-size:12px; letter-spacing:.42em;
-    color:var(--clay-d); text-transform:uppercase;
-  }
-  .ticket-main{ padding:42px 48px 40px; }
-  .ticket-top{
-    display:flex; justify-content:space-between; align-items:center; gap:14px;
-    font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
-  }
-  .ticket-top .proj{ color:var(--clay-d); }
-  .status{ display:inline-flex; align-items:center; gap:7px; color:var(--sage); }
-  .status::before{ content:''; width:5px; height:5px; border-radius:50%; background:var(--sage); display:block; }
-  .ticket h2{
-    font-family:var(--display); font-weight:500;
-    font-size:clamp(32px,4.4vw,50px); line-height:1.1; letter-spacing:-0.015em;
-    margin:20px 0 8px;
-  }
-  .ticket h2 span{ font-style:italic; }
-  .ticket-sub{
-    font-family:var(--serif); font-size:14.5px; color:var(--navy-2);
-    margin:0 0 22px;
-  }
-  .ticket-desc{
-    margin:0; font-size:14px; line-height:1.95; font-weight:300;
-    color:var(--navy-2); max-width:640px; word-break:keep-all;
-  }
-  .arch-stats{
-    display:grid; grid-template-columns:repeat(4,1fr);
-    margin:34px 0 30px;
-    border-top:1px dotted var(--hair); border-bottom:1px dotted var(--hair);
-  }
-  .arch-stats div{
-    padding:18px 10px 17px 0;
-  }
-  .arch-stats div + div{ padding-left:22px; border-left:1px dotted var(--hair); }
-  .arch-stats b{
-    display:block; font-family:var(--display); font-weight:500;
-    font-size:clamp(26px,3vw,34px); line-height:1; letter-spacing:-0.01em;
-  }
-  .arch-stats b small{ font-size:.55em; font-family:var(--sans); font-weight:400; letter-spacing:0; color:var(--navy-3); margin-left:3px; }
-  .arch-stats span{
-    display:block; margin-top:9px;
-    font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--navy-3);
-  }
-  .arch-stats .is-ongoing b{ font-size:clamp(20px,2.2vw,24px); letter-spacing:0; }
-  .arch-stats .is-ongoing b small{ font-size:.6em; }
-  .card-actions{ display:flex; flex-wrap:wrap; gap:12px; }
-  .btn{
-    display:inline-flex; align-items:center; gap:10px;
-    padding:14px 24px; font-size:12.5px; letter-spacing:.06em;
-    text-decoration:none; border:1px solid var(--navy); color:var(--navy);
-    background:transparent; transition:background .2s ease, color .2s ease, border-color .2s ease;
-  }
-  .btn .ar{ font-family:var(--display); font-size:15px; line-height:1; transition:transform .2s ease; }
-  .btn:hover{ background:var(--navy); color:var(--sand); }
-  .btn:hover .ar{ transform:translateX(3px); }
-  .btn.primary{ background:var(--navy); color:var(--sand); }
-  .btn.primary:hover{ background:var(--clay); border-color:var(--clay); }
+  .card .links a:hover{ opacity:.55; }
+  .card .links a.ghost{ border-bottom-color:transparent; color:var(--ink-3); }
+  .card .links a.ghost:hover{ color:var(--ink); border-bottom-color:var(--ink); }
 
-  /* ---------- series ---------- */
-  .series-label{
-    display:flex; align-items:baseline; gap:12px;
-    margin:0 0 18px;
-    font-size:10px; letter-spacing:.24em; text-transform:uppercase; color:var(--navy-3);
-  }
-  .series-label span{
-    font-family:var(--display); font-size:11.5px; letter-spacing:.14em; color:var(--clay-d);
-  }
-  .ticket-next{
-    margin-top:26px; background:transparent; border:1px dashed var(--hair);
-    box-shadow:none;
-  }
-  .ticket-next .stub{ background:transparent; }
-  .ticket-next .stub p{ font-size:11.5px; letter-spacing:.34em; }
-  .ticket-next .ticket-main{ padding:34px 48px 32px; }
-  .ticket-next h2{
-    font-size:clamp(25px,3.2vw,36px); margin:16px 0 8px; color:var(--navy-2);
-  }
-  .status.is-prep{ color:var(--clay-d); }
-  .status.is-prep::before{ background:var(--clay); }
-  .ticket-soon{
-    margin:26px 0 0; padding-top:18px; border-top:1px dotted var(--hair);
-    font-size:11.5px; letter-spacing:.06em; color:var(--navy-3);
-  }
-
-  /* ---------- project 02 · shelf entry ---------- */
-  .entry-head{ margin:32px 0 0; padding-top:22px; border-top:1px dotted var(--hair); }
-  .entry-kicker{
-    margin:0 0 12px; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase;
-    color:var(--clay-d);
-  }
-  .entry-book{
-    font-family:var(--serif); font-weight:400; font-size:clamp(22px,2.7vw,27px);
-    line-height:1.45; letter-spacing:-0.02em; margin:0; word-break:keep-all;
-  }
-  .entry-book span{
-    display:inline-block; margin-left:10px;
-    font-family:var(--sans); font-size:11.5px; font-weight:400;
-    letter-spacing:.04em; color:var(--navy-3);
-  }
-  .entry-q{
-    margin:8px 0 0; font-family:var(--display); font-style:italic;
-    font-size:clamp(15px,1.8vw,18px); letter-spacing:.01em; color:var(--clay-d);
-  }
-  .insights{
-    display:grid; grid-template-columns:1fr 1fr; gap:1px;
-    background:var(--hair); border:1px solid var(--hair); margin:26px 0 0;
-  }
-  .insight{ background:var(--paper); padding:22px 22px 24px; }
-  .insight-top{
-    display:flex; justify-content:space-between; align-items:baseline; gap:10px;
-    font-size:9.5px; letter-spacing:.2em; text-transform:uppercase;
-  }
-  .insight-no{ color:var(--clay-d); }
-  .insight-pg{ font-family:var(--display); font-size:13px; letter-spacing:.06em; color:var(--navy-2); white-space:nowrap; }
-  .insight h3{
-    font-family:var(--serif); font-weight:400; font-size:16.5px; line-height:1.5;
-    letter-spacing:-0.015em; margin:13px 0 0; word-break:keep-all;
-  }
-  .insight-en{
-    font-family:var(--display); font-style:italic; font-size:12.5px;
-    color:var(--navy-3); margin:5px 0 0;
-  }
-  .insight .tx{
-    margin:13px 0 0; padding-top:13px; border-top:1px dotted var(--hair-2);
-    font-size:13px; line-height:1.85; font-weight:300; color:var(--navy-2);
-    word-break:keep-all;
-  }
-  .insight .tx q{ quotes:'“' '”'; color:var(--navy); }
-
-  /* ---------- section frame ---------- */
-  .sec{ padding:84px 0 0; }
-  .sec-head{
-    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline;
-    gap:8px 24px;
-    padding-top:14px; border-top:1px solid var(--navy);
-    margin-bottom:46px;
-  }
-  .sec-label{
-    display:flex; align-items:baseline; gap:16px;
-    font-size:10.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--navy-2);
-  }
-  .sec-label span{ font-family:var(--display); font-size:12px; letter-spacing:.1em; color:var(--clay-d); }
-  .sec-label i{
-    font-family:var(--display); font-style:italic; font-size:15px;
-    letter-spacing:.05em; color:var(--clay-d); text-transform:none;
-  }
-  .sec-title{
-    font-family:var(--serif); font-weight:400; font-size:17px;
-    color:var(--navy); margin:0; letter-spacing:-0.01em;
-  }
-
-  /* ---------- answer ---------- */
-  .answer-quote{
-    font-family:var(--serif); font-weight:400;
-    font-size:clamp(23px,3.2vw,36px); line-height:1.62; letter-spacing:-0.025em;
-    margin:0; max-width:920px; word-break:keep-all;
-  }
-  .answer-quote .num{
-    font-family:var(--display); font-style:italic; font-weight:500;
-    font-size:1.18em; color:var(--clay-d); letter-spacing:0;
-    padding:0 .06em;
-  }
-  .answer-quote .hl{
-    color:var(--clay-d);
-  }
-  .answer-body{
-    max-width:660px; margin:28px 0 0;
-    font-size:14.5px; line-height:2; font-weight:300; color:var(--navy-2);
-    word-break:keep-all;
-  }
-  .answer-body strong{ font-weight:500; color:var(--navy); }
-
-  .forms{ margin-top:60px; border-top:1px dotted var(--hair); padding-top:34px; }
-  .forms-head{
-    font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--navy-3);
-    margin:0 0 28px;
-  }
-  .form-row{
-    display:grid; grid-template-columns:210px 1fr; gap:36px; align-items:start;
-    padding:20px 0;
-  }
-  .form-row + .form-row{ border-top:1px dotted var(--hair-2); }
-  .form-name{ margin:0; font-family:var(--serif); font-size:18px; line-height:1.4; }
-  .form-name span{
-    font-family:var(--display); font-style:italic; font-size:14px;
-    color:var(--navy-3); margin-left:8px;
-  }
-  .form-count{
-    display:block; margin-top:7px;
-    font-family:var(--sans); font-size:11.5px; letter-spacing:.1em; font-weight:400;
-    color:var(--clay-d);
-  }
-  .bar-track{ height:8px; background:var(--hair-2); position:relative; }
-  .bar-fill{
-    position:absolute; inset:0 auto 0 0; width:0;
-    background:var(--sage);
-    animation:grow 1.15s cubic-bezier(.22,.72,.18,1) forwards;
-  }
-  .form-row.is-key .bar-track{ height:14px; }
-  .form-row.is-key .bar-fill{ background:var(--clay); }
-  .form-desc{
-    margin:12px 0 0; font-size:13px; line-height:1.9; font-weight:300;
-    color:var(--navy-2); word-break:keep-all;
-  }
-  .form-row.is-key .form-name{ color:var(--clay-d); }
-  .form-row.is-key .form-name span{ color:var(--navy-3); }
-  @keyframes grow{ from{ width:0; } }
-  .forms-note{
-    margin:30px 0 0; padding-top:18px; border-top:1px dotted var(--hair);
-    font-size:11.5px; line-height:1.8; color:var(--navy-3); font-weight:300;
-  }
-
-  /* ---------- six questions ---------- */
-  .routes-lead{
-    max-width:620px; font-size:14px; line-height:1.95; font-weight:300;
-    color:var(--navy-2); margin:-22px 0 40px; word-break:keep-all;
-  }
-  .routes{
-    display:grid; grid-template-columns:repeat(3,1fr);
-    gap:1px; background:var(--hair); border:1px solid var(--hair);
-  }
-  .route{
-    background:var(--paper); padding:30px 28px 32px;
-    display:flex; flex-direction:column;
-  }
-  .route-top{
-    display:flex; justify-content:space-between; align-items:baseline;
-    font-size:9.5px; letter-spacing:.2em; text-transform:uppercase;
-  }
-  .route-no{ color:var(--clay-d); }
-  .route-cnt{ font-family:var(--display); font-size:14.5px; letter-spacing:.06em; color:var(--navy-2); }
-  .route-cnt i{ font-style:normal; font-family:var(--sans); font-size:10px; letter-spacing:.14em; color:var(--navy-3); margin-left:4px; }
-  .route h3{
-    font-family:var(--serif); font-weight:400; font-size:17.5px; line-height:1.55;
-    letter-spacing:-0.015em; margin:18px 0 6px; word-break:keep-all;
-  }
-  .route-en{
-    font-family:var(--display); font-style:italic; font-size:13.5px;
-    color:var(--navy-3); margin:0;
-  }
-  .route-desc{
-    margin:18px 0 0; padding-top:16px; border-top:1px dotted var(--hair);
-    font-size:13px; line-height:1.9; font-weight:300; color:var(--navy-2);
-    word-break:keep-all;
-  }
-  .route-desc{ position:relative; }
-  .route-desc::before{
-    content:''; position:absolute; left:0; top:0; width:14px; height:1px; background:var(--clay);
-  }
-
-  /* ---------- shelf ---------- */
-  .shelf{
-    list-style:none; margin:0; padding:0;
-    display:grid; grid-template-columns:1fr 1fr; column-gap:72px;
-    grid-template-rows:repeat(5, auto);
-    grid-auto-flow:column;
-  }
-  .shelf li{
-    display:flex; align-items:baseline; gap:14px;
-    padding:15px 0 14px; border-bottom:1px dotted var(--hair);
-  }
-  .shelf-no{
-    font-family:var(--display); font-size:12px; letter-spacing:.08em;
-    color:var(--clay-d); min-width:20px;
-  }
-  .shelf-body{ min-width:0; }
-  .shelf-title{
-    margin:0; font-family:var(--serif); font-size:15px; line-height:1.5;
-    word-break:keep-all;
-  }
-  .shelf-author{
-    margin:3px 0 0; font-size:11px; letter-spacing:.02em;
-    color:var(--navy-3); font-weight:300;
-  }
-  .shelf-dots{
-    flex:1; border-bottom:1px dotted var(--hair); transform:translateY(-4px); min-width:16px;
-  }
-  .shelf-count{
-    font-family:var(--display); font-size:15px; letter-spacing:.06em;
-    color:var(--navy); white-space:nowrap;
-  }
-  .shelf-note{
-    margin:26px 0 0; font-size:11.5px; line-height:1.8; font-weight:300;
-    color:var(--navy-3); text-align:right;
-  }
-  .proj-bridge{
-    margin:44px 0 0; padding-top:18px; border-top:1px dotted var(--hair);
-    font-size:12px; line-height:1.95; font-weight:300; color:var(--navy-3);
-    word-break:keep-all;
-  }
-  /* ---------- art reference ---------- */
-  .art-ref{
-    margin:46px 0 0; padding-top:26px; border-top:1px solid var(--navy);
-    display:grid; grid-template-columns:1fr auto; gap:24px 44px; align-items:end;
-  }
-  .art-ref-label{
-    grid-column:1/-1; margin:0 0 -4px;
-    font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--clay-d);
-  }
-  .art-ref h3{
-    font-family:var(--serif); font-weight:400; font-size:clamp(18px,2.1vw,22px);
-    line-height:1.55; letter-spacing:-0.015em; margin:0; word-break:keep-all;
-  }
-  .art-ref-sub{
-    margin:9px 0 0; font-family:var(--display); font-style:italic;
-    font-size:14.5px; letter-spacing:.02em; color:var(--navy-3);
-  }
-  .art-ref-desc{
-    margin:16px 0 0; max-width:640px; padding-top:14px; border-top:1px dotted var(--hair);
-    font-size:13px; line-height:1.95; font-weight:300; color:var(--navy-2);
-    word-break:keep-all;
-  }
-  .art-ref-btn{ white-space:nowrap; }
-  .proj-bridge span{
-    margin-right:12px;
-    font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--clay-d);
-  }
-  .next-proj{ margin-top:88px; text-align:center; }
-  .next-proj .np-kicker{
-    margin:0 0 12px; font-size:9px; letter-spacing:.26em; text-transform:uppercase; color:var(--clay-d);
-  }
-  .next-proj .np-text{
-    margin:0; font-family:var(--serif); font-size:13.5px; color:var(--navy-3);
-  }
-
-  /* ---------- quotes ---------- */
-  .quotes{ display:grid; grid-template-columns:1fr 1fr; column-gap:72px; }
-  .quote-card{
-    margin:0 0 46px; padding-top:22px; border-top:1px solid var(--navy);
-  }
-  .quote-card blockquote{
-    margin:0 0 18px; font-family:var(--serif); font-weight:400;
-    font-size:18px; line-height:1.8; letter-spacing:-0.015em;
-    word-break:keep-all;
-  }
-  .quote-card.wide{ grid-column:1/-1; }
-  .quote-card.wide blockquote{
-    font-size:clamp(21px,2.6vw,28px); line-height:1.68; max-width:900px;
-  }
-
-  .quote-card figcaption{
-    display:flex; flex-wrap:wrap; justify-content:flex-start; align-items:baseline; gap:6px 18px;
-    font-size:10.5px; letter-spacing:.16em; text-transform:uppercase;
-    color:var(--clay-d);
-  }
-  .quote-card figcaption .pg{
-    font-family:var(--display); font-size:13px; letter-spacing:.08em;
-    text-transform:none; color:var(--navy-2); white-space:nowrap;
-  }
-  .q-note{
-    margin:14px 0 0; font-size:12.5px; line-height:1.9; font-weight:300;
-    color:var(--navy-3); word-break:keep-all;
-  }
-
-  /* ---------- footer ---------- */
   footer{
-    margin-top:40px; padding:26px 0 44px; border-top:1px solid var(--navy);
-    display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 24px;
-    font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--navy-2);
+    border-top:1px solid var(--line); padding:26px 0 46px;
+    display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px;
+    font-family:var(--display); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3);
   }
-  footer span:last-child{ color:var(--navy-3); }
 
-  @media (max-width:980px){
-    .shell{ padding:0 30px; }
-    .hero{ grid-template-columns:1fr; gap:40px; padding:56px 0 48px; }
-    .hero-right{ border-left:none; padding-left:0; border-top:1px solid var(--hair); padding-top:30px; }
-    .ticket{ grid-template-columns:1fr; }
-    .ticket-next .ticket-main{ padding:28px 26px 30px; }
-    .stub{ border-right:none; border-bottom:1px dashed var(--hair); padding:18px 24px; justify-content:flex-start; }
-    .stub::before, .stub::after{ display:none; }
-    .stub p{ writing-mode:horizontal-tb; letter-spacing:.3em; font-size:10.5px; }
-    .ticket-main{ padding:32px 30px 32px; }
-    .form-row{ grid-template-columns:1fr; gap:12px; }
-    .routes{ grid-template-columns:repeat(2,1fr); }
-    .shelf{ grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row; column-gap:0; }
-    .quotes{ grid-template-columns:1fr; column-gap:0; }
-    .art-ref{ grid-template-columns:1fr; gap:20px; align-items:start; }
-    .art-ref-btn{ justify-self:start; }
+  @media (max-width:900px){
+    .shell{ padding:0 22px; }
+    .hero{ padding:64px 0 48px; }
+    .cards{ grid-template-columns:minmax(0,1fr); gap:18px; padding-bottom:64px; }
+    .card{ min-height:0; padding:22px 20px 26px; }
+    .nav{ gap:20px; }
+    .brand{ font-size:10.5px; letter-spacing:.16em; }
   }
-  @media (max-width:620px){
-    .shell{ padding:0 20px; }
-    .masthead{ font-size:9px; letter-spacing:.16em; }
-    .mast-meta{ display:none; }
-    h1{ font-size:clamp(31px,8.6vw,38px); }
-    .ticket-main{ padding:26px 20px 28px; }
-    .arch-stats{ grid-template-columns:1fr 1fr; }
-    .arch-stats div + div{ padding-left:0; border-left:none; }
-    .arch-stats div:nth-child(even){ padding-left:18px; border-left:1px dotted var(--hair); }
-    .arch-stats div:nth-child(n+3){ border-top:1px dotted var(--hair); }
-    .card-actions .btn{ flex:1 1 100%; justify-content:center; }
-    .routes{ grid-template-columns:1fr; }
-    .sec{ padding-top:64px; }
-    .sec-title{ font-size:15px; }
-    .stamp-index{ gap:18px; margin-top:28px; }
-    .stamp{ width:78px; }
-    .stamp span{ font-size:9px; letter-spacing:.1em; }
-    .answer-quote{ font-size:22px; }
-    .quote-card blockquote{ font-size:17px; }
-    .insights{ grid-template-columns:1fr; }
-    .insight{ padding:20px 18px 22px; }
-    .entry-book span{ display:block; margin:6px 0 0; }
+  @media (max-width:560px){
+    .topbar{ flex-direction:column; align-items:flex-start; gap:14px; }
+    .nav .dot{ display:none; }
   }
-  @media (prefers-reduced-motion:reduce){
-    html{ scroll-behavior:auto; }
-    .bar-fill{ animation:none; }
-  }
-  @media print{
-    body{ background:#fff; }
-    .bar-fill{ animation:none; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    .bar-track{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    .ticket{ box-shadow:none; }
-    .sec{ padding-top:48px; }
-  }
+  @media (prefers-reduced-motion:reduce){ *{ transition:none !important; } }
 </style>
 </head>
 <body>
+
 <div class="shell">
 
-  <div class="masthead">
-    <div class="brand"><b>Hani Han</b><span>Archive</span></div>
-    <div class="mast-meta">Vol. 01<i>·</i>2026</div>
-  </div>
-
-  <header class="hero">
-    <div>
-      <div class="eyebrow">Reading &amp; Thinking Archive</div>
-      <h1>
-        <span class="line">AI 시대,</span>
-        <span class="line">책에서 답을 찾습니다</span>
-      </h1>
-      <p class="hero-en">Questions we still ask ourselves</p>
-    </div>
-    <div class="hero-right">
-      <p class="hero-lead">
-        AI가 매끈한 평균값과 답을 대신 내놓는 시대에, 인간이 직접 묻고 겪어야 할 질문들을 책 속에서 길어 올려 기록합니다.
-      </p>
-      <div class="hero-meta">
-        <span>Project 01 여행의 이유<em>/</em></span>
-        <span>Project 02 연결의 이유<em>/</em></span>
-        <span class="live">계속 확장 중</span>
-      </div>
-      <nav class="stamp-index" aria-label="프로젝트 색인">
-        <a class="stamp is-live" href="#project-01">
-          <svg viewBox="0 0 100 100" aria-hidden="true">
-            <defs><path id="stampPath01" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
-            <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="0.7"/>
-            <circle cx="50" cy="50" r="43.5" fill="none" stroke="currentColor" stroke-width="0.4" stroke-dasharray="1 3"/>
-            <text font-size="6.1" letter-spacing="3" fill="currentColor" font-family="Cormorant Garamond, serif">
-              <textPath href="#stampPath01" startOffset="2%">PROJECT 01 · TRAVEL · LIVE ·</textPath>
-            </text>
-            <text x="50" y="56" text-anchor="middle" font-size="16" fill="currentColor" font-family="Cormorant Garamond, serif" font-style="italic">01</text>
-          </svg>
-          <span>여행의 이유</span>
-        </a>
-        <a class="stamp is-prep" href="#project-02">
-          <svg viewBox="0 0 100 100" aria-hidden="true">
-            <defs><path id="stampPath02" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
-            <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="0.7"/>
-            <circle cx="50" cy="50" r="43.5" fill="none" stroke="currentColor" stroke-width="0.4" stroke-dasharray="1 3"/>
-            <text font-size="6.1" letter-spacing="3" fill="currentColor" font-family="Cormorant Garamond, serif">
-              <textPath href="#stampPath02" startOffset="2%">PROJECT 02 · CONNECT · PREP ·</textPath>
-            </text>
-            <text x="50" y="56" text-anchor="middle" font-size="16" fill="currentColor" font-family="Cormorant Garamond, serif" font-style="italic">02</text>
-          </svg>
-          <span>연결의 이유</span>
-        </a>
-      </nav>
-    </div>
+  <header class="topbar">
+    <a class="brand" href="/">Hani Han<span>·</span>Reading Archive</a>
+    <nav class="nav">
+      <a href="/travel-mindmap/">01 여행의 이유</a>
+      <span class="dot" aria-hidden="true"></span>
+      <a href="/connect/">02 연결의 이유</a>
+    </nav>
   </header>
 
-  <div class="ticket-wrap">
-    <p class="series-label"><span>Series</span>진행 중인 프로젝트</p>
-    <article class="ticket" id="project-01">
-      <div class="stub">
-        <p>Project 01 · 여행의 이유</p>
+  <section class="hero">
+    <p class="kicker">Personal Archive · Vol. 01 — 2026</p>
+    <h1>
+      <span>AI 시대,</span>
+      <span>책에서 답을 찾습니다</span>
+    </h1>
+    <p class="sub">
+      AI가 매끈한 답을 대신 내놓는 시대에, 인간이 직접 묻고 겪어야 할 질문을
+      책에서 길어 올려 기록합니다. 지금은 <em>두 개의 질문</em>으로 시작했습니다.
+    </p>
+  </section>
+
+  <section class="cards" aria-label="프로젝트">
+
+    <article class="card" id="project-01">
+      <div class="card-head">
+        <span class="num">01</span>
+        <span class="state">Now open</span>
       </div>
-      <div class="ticket-main">
-        <div class="ticket-top">
-          <span class="proj">Project 01 — Travel</span>
-          <span class="status">Now Open</span>
-        </div>
-        <h2>Why Do We <span>Travel?</span></h2>
-        <p class="ticket-sub">문학으로 읽는 여행 마인드맵</p>
-        <p class="ticket-desc">
-          몽테뉴·카뮈·메스트르·알랭 드 보통까지, 여행을 다룬 여러 책과 한 화가의 그림에서 뽑은 62개 기록.
-          여행이 던지는 6가지 질문과 3가지 앎의 양식으로 엮어, AI 시대에 사람이 직접 떠나는 일이 왜 필요한지 묻습니다.
-          클릭하면 질문별로 뻗어나가는 인터랙티브 마인드맵으로 들어갑니다.
+
+      <div class="card-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="320" height="200" fill="#FAFAFA"/>
+          <path d="M0 150 H320" stroke="#E1E1E1" stroke-width="1"/>
+          <path d="M92 150 V86 a38 38 0 0 1 76 0 V150" stroke="#111111" stroke-width="1.2"/>
+          <path d="M104 150 V92 a26 26 0 0 1 52 0 V150" stroke="#DADADA" stroke-width="1"/>
+          <path d="M92 150 H168" stroke="#111111" stroke-width="1.2"/>
+          <path d="M186 150 h26 M200 138 h26 M214 126 h26 M228 114 h26" stroke="#DADADA" stroke-width="1"/>
+          <path d="M110 150 h48" stroke="#FAFAFA" stroke-width="0"/>
+          <circle cx="243" cy="62" r="13" stroke="#E1E1E1" stroke-width="1"/>
+          <path d="M60 150 v-38" stroke="#EFEFEF" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="card-body">
+        <p class="ko">여행의 이유 · Project 01</p>
+        <h2>Why Do<br>We Travel?</h2>
+        <p class="desc">
+          <b>62개 기록 · 6가지 질문 · 3가지 앎의 양식.</b><br>
+          문학과 미술에서 뽑은 구절을 질문별로 엮어, 몸으로 떠나는 일이 왜 남는지 묻습니다.
         </p>
-        <div class="arch-stats">
-          <div><b>62<small>개</small></b><span>Records</span></div>
-          <div><b>6<small>가지</small></b><span>Questions</span></div>
-          <div><b>3<small>가지</small></b><span>Ways to Know</span></div>
-          <div class="is-ongoing"><b>계속<small>추가</small></b><span>Books · Ongoing</span></div>
-        </div>
-        <div class="card-actions">
-          <a class="btn primary" href="https://hanijidori-cmd.github.io/travel-mindmap/">마인드맵 탐험하기 <span class="ar">→</span></a>
-          <a class="btn" href="https://hanijidori-cmd.github.io/travel-mindmap/#index">62건 전체 보기 <span class="ar">→</span></a>
+        <div class="links">
+          <a href="/travel-mindmap/">마인드맵 탐험하기 →</a>
+          <a class="ghost" href="/travel-mindmap/#overview">아카이브 요약 →</a>
         </div>
       </div>
     </article>
 
-    <article class="ticket" id="project-02">
-      <div class="stub">
-        <p>Project 02 · 연결의 이유</p>
+    <article class="card" id="project-02">
+      <div class="card-head">
+        <span class="num">02</span>
+        <span class="state">계속 추가 · Ongoing</span>
       </div>
-      <div class="ticket-main">
-        <div class="ticket-top">
-          <span class="proj">Project 02 — Connect</span>
-          <span class="status">Now Open</span>
-        </div>
-        <h2>Why Do We <span>Connect?</span></h2>
-        <p class="ticket-sub">고립된 시대에 다시 잇는 공간과 공동체</p>
-        <p class="ticket-desc">
-          모든 것이 비대면과 효율로 연결되는 시대에, 왜 인간은 여전히 함께 모이고 머무를
-          물리적 공간이 필요한지 책과 사유를 모아 갑니다. 서가의 첫 자리에는 홍윤철의
-          『호모 커먼스』를 놓았습니다.
+
+      <div class="card-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="320" height="200" fill="#FAFAFA"/>
+          <path d="M0 158 H320" stroke="#E1E1E1" stroke-width="1"/>
+          <rect x="96" y="66" width="24" height="92" fill="#111111"/>
+          <rect x="200" y="86" width="24" height="72" fill="#111111"/>
+          <path d="M120 78 C150 42, 172 42, 200 96" stroke="#111111" stroke-width="1"/>
+          <path d="M60 158 v-26 M264 158 v-44" stroke="#E1E1E1" stroke-width="1"/>
+          <circle cx="120" cy="78" r="2" fill="#111111"/>
+          <circle cx="200" cy="96" r="2" fill="#111111"/>
+        </svg>
+      </div>
+
+      <div class="card-body">
+        <p class="ko">연결의 이유 · Project 02</p>
+        <h2>Why Do<br>We Connect?</h2>
+        <p class="desc">
+          고립된 시대에 다시 잇는 공간과 공동체.<br>
+          『호모 커먼스』에서 시작한 서가를 계속 채워 갑니다.
         </p>
-
-        <div class="entry-head">
-          <p class="entry-kicker">First Entry · 서가 첫 기록</p>
-          <h3 class="entry-book">『호모 커먼스』<span>홍윤철 · 포르체, 2022</span></h3>
-          <p class="entry-q">우리는 왜 연결을 원하는가?</p>
+        <div class="links">
+          <a href="/connect/">서가 보기 →</a>
         </div>
-
-        <div class="insights">
-          <article class="insight">
-            <div class="insight-top"><span class="insight-no">01</span><span class="insight-pg">10–11쪽</span></div>
-            <h3>존재의 본능</h3>
-            <p class="insight-en">Born to Belong</p>
-            <p class="tx">
-              인간은 태어나는 순간부터 누군가의 돌봄 없이는 살아남지 못합니다.
-              이익을 따지기 전에, 더불어 사는 마음이 이미 우리 안에 새겨져 있다는 뜻입니다.
-            </p>
-          </article>
-          <article class="insight">
-            <div class="insight-top"><span class="insight-no">02</span><span class="insight-pg">286–293쪽</span></div>
-            <h3>웰빙의 조건</h3>
-            <p class="insight-en">Wellbeing Is Shared</p>
-            <p class="tx">
-              진짜 웰빙은 혼자만의 안락함이 아니라 ‘사회적 기능’에서 옵니다.
-              연결되고, 나누고, 공동체에 참여할수록 개인의 삶도 함께 풍요로워집니다.
-            </p>
-          </article>
-          <article class="insight">
-            <div class="insight-top"><span class="insight-no">03</span><span class="insight-pg">309–311 · 332쪽</span></div>
-            <h3>디지털 시대의 역설</h3>
-            <p class="insight-en">The Digital Paradox</p>
-            <p class="tx">
-              <q>사이버상에서 사람들이 더 많이 연결될수록 현실 세계에서의 소통과 관계성은 더 단절되는 경향을 보인다.</q>
-              디지털 자아와 AI가 나를 넓혀 주더라도, 사회적 존재로서의 ‘나’는 결국 현실의 만남 속에서 완성됩니다.
-            </p>
-          </article>
-          <article class="insight">
-            <div class="insight-top"><span class="insight-no">04</span><span class="insight-pg">346–347쪽</span></div>
-            <h3>내일을 위한 공유</h3>
-            <p class="insight-en">Commons for Tomorrow</p>
-            <p class="tx">
-              우리는 지구를 소유한 주인이 아니라 미래 세대에 물려줄 관리자입니다.
-              고립과 양극화를 넘어 동등하게 만나는 공유지의 광장이 있어야 공동체가 이어집니다.
-            </p>
-          </article>
-        </div>
-
-        <p class="ticket-soon">계속 추가 · ONGOING — 책을 한 권씩 더 읽으며 이 서가는 늘어납니다.</p>
       </div>
     </article>
-  </div>
 
-  <p class="proj-bridge">
-    <span>Project 01 · 여행의 이유</span>
-    — 이 아래 네 장은 이 프로젝트의 기록입니다. 책을 더 읽으면 이 기록도 함께 늘어납니다.
-  </p>
-
-  <section class="sec">
-    <div class="sec-head">
-      <div class="sec-label"><span>01</span><i>The Answer</i></div>
-      <h2 class="sec-title">이 프로젝트가 말하는 한 줄 결론</h2>
-    </div>
-
-    <p class="answer-quote">
-      62개 기록 가운데 가장 많은 <span class="num">30</span>개가
-      <span class="hl">‘몸으로 직접 겪는 경험’</span>을 가리킵니다.
-    </p>
-    <p class="answer-body">
-      AI가 과거 데이터의 매끈한 평균값을 대신 내놓을수록, 인간에게 남는 여행의 본질은 결국
-      <strong>몸으로 부딪치고 스스로를 돌아보는 데</strong> 있다는 것이 이 아카이브의 답입니다.
-      책들이 말하는 ‘아는 방법’은 세 가지였습니다. 한 걸음 떨어져 바라보기, 몸과 감각으로 겪기,
-      계획 없이 우연히 마주치기.
-    </p>
-
-    <div class="forms">
-      <p class="forms-head">Three Ways of Knowing · 3가지 앎의 양식</p>
-      <div class="form-row">
-        <div>
-          <p class="form-name">관찰 <span>Observation</span></p>
-          <span class="form-count">16개 기록</span>
-        </div>
-        <div>
-          <div class="bar-track"><span class="bar-fill" style="width:53.3%; animation-delay:.15s;"></span></div>
-          <p class="form-desc">한 걸음 떨어져 이성적으로 바라보기 — 사진과 기록으로 남기고, 비교하고, 판단하는 앎.</p>
-        </div>
-      </div>
-      <div class="form-row is-key">
-        <div>
-          <p class="form-name">체화된 경험 <span>Embodied</span></p>
-          <span class="form-count">30개 기록 · 가장 많음</span>
-        </div>
-        <div>
-          <div class="bar-track"><span class="bar-fill" style="width:100%; animation-delay:.3s;"></span></div>
-          <p class="form-desc">몸과 감각으로 부딪치기 — 더위와 피로, 낯선 냄새와 소리처럼 직접 겪어야만 생기는 앎.</p>
-        </div>
-      </div>
-      <div class="form-row">
-        <div>
-          <p class="form-name">조우 <span>Encounter</span></p>
-          <span class="form-count">8개 기록</span>
-        </div>
-        <div>
-          <div class="bar-track"><span class="bar-fill" style="width:26.7%; animation-delay:.45s;"></span></div>
-          <p class="form-desc">계획 없는 우연한 마주침 — 길 위에서 예정에 없던 사람과 장면을 만나는 앎.</p>
-        </div>
-      </div>
-      <p class="forms-note">
-        한 항목이 두 양식에 걸치거나 아직 분류 전인 경우가 있어, 세 숫자의 합은 62보다 적습니다.
-        막대 길이는 가장 많은 30개를 기준으로 했습니다.
-      </p>
-    </div>
   </section>
-
-  <section class="sec">
-    <div class="sec-head">
-      <div class="sec-label"><span>02</span><i>Six Questions</i></div>
-      <h2 class="sec-title">여행이 던지는 6가지 질문</h2>
-    </div>
-    <p class="routes-lead">
-      같은 질문을 시대가 다른 책들이 서로 다르게 답합니다. 어느 쪽이 정답이라기보다,
-      지금 내 여행이 어디쯤 서 있는지 보여주는 지도에 가깝습니다.
-    </p>
-
-    <div class="routes">
-      <article class="route">
-        <div class="route-top"><span class="route-no">Route 01</span><span class="route-cnt">16<i>구절</i></span></div>
-        <h3>이동 자체가 목적 vs 목표지향적 여행</h3>
-        <p class="route-en">Movement as the Destination</p>
-        <p class="route-desc">도장을 찍듯 명소를 소비하는가, 걷고 움직이는 시간 자체를 즐기는가</p>
-      </article>
-
-      <article class="route">
-        <div class="route-top"><span class="route-no">Route 02</span><span class="route-cnt">2<i>구절</i></span></div>
-        <h3>유연한 계획 vs 경직된 계획</h3>
-        <p class="route-en">The Flexible Plan</p>
-        <p class="route-desc">짜여진 일정표를 따를 것인가, 길 위에서 만나는 우연에 맡길 것인가</p>
-      </article>
-
-      <article class="route">
-        <div class="route-top"><span class="route-no">Route 03</span><span class="route-cnt">4<i>구절</i></span></div>
-        <h3>문화적 개방성과 자기모순</h3>
-        <p class="route-en">Openness and Its Contradiction</p>
-        <p class="route-desc">낯선 문화를 편견 없이 받아들이면서도, 내 습관을 버리지 못하는 모순</p>
-      </article>
-
-      <article class="route">
-        <div class="route-top"><span class="route-no">Route 04</span><span class="route-cnt">7<i>구절</i></span></div>
-        <h3>동행 vs 고독</h3>
-        <p class="route-en">Company or Solitude</p>
-        <p class="route-desc">함께 나누는 기쁨과, 오직 혼자일 때만 들리는 내면의 목소리</p>
-      </article>
-
-      <article class="route">
-        <div class="route-top"><span class="route-no">Route 05</span><span class="route-cnt">14<i>구절</i></span></div>
-        <h3>자신으로부터 도망칠 수 없다</h3>
-        <p class="route-en">Nowhere Without Yourself</p>
-        <p class="route-desc">어디로 떠나든 결국 자기 자신을 데리고 간다는 묵직한 진실</p>
-      </article>
-
-      <article class="route">
-        <div class="route-top"><span class="route-no">Route 06</span><span class="route-cnt">4<i>구절</i></span></div>
-        <h3>노년의 여행과 죽음</h3>
-        <p class="route-en">Age, and the End of the Road</p>
-        <p class="route-desc">시간이 흐르고 유한함을 마주해도, 왜 우리는 끝내 떠나기를 멈추지 않는가</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="sec-head">
-      <div class="sec-label"><span>03</span><i>The Shelf</i></div>
-      <h2 class="sec-title">수록 서가 · 읽고 기록한 책들</h2>
-    </div>
-    <ol class="shelf">
-      <li>
-        <span class="shelf-no">01</span>
-        <div class="shelf-body">
-          <p class="shelf-title">몽테뉴 『에세』</p>
-          <p class="shelf-author">미셸 드 몽테뉴</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">7</span>
-      </li>
-      <li>
-        <span class="shelf-no">02</span>
-        <div class="shelf-body">
-          <p class="shelf-title">라셀라스</p>
-          <p class="shelf-author">새뮤얼 존슨</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">2</span>
-      </li>
-      <li>
-        <span class="shelf-no">03</span>
-        <div class="shelf-body">
-          <p class="shelf-title">싯다르타</p>
-          <p class="shelf-author">헤르만 헤세</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">2</span>
-      </li>
-      <li>
-        <span class="shelf-no">04</span>
-        <div class="shelf-body">
-          <p class="shelf-title">르 부아야주 데흑토르</p>
-          <p class="shelf-author">프랑수아 를로르</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">2</span>
-      </li>
-      <li>
-        <span class="shelf-no">05</span>
-        <div class="shelf-body">
-          <p class="shelf-title">카뮈 여행산문</p>
-          <p class="shelf-author">알베르 카뮈</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">3</span>
-      </li>
-      <li>
-        <span class="shelf-no">06</span>
-        <div class="shelf-body">
-          <p class="shelf-title">문방구 에세이</p>
-          <p class="shelf-author">미상 · 동시대 에세이</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">4</span>
-      </li>
-      <li>
-        <span class="shelf-no">07</span>
-        <div class="shelf-body">
-          <p class="shelf-title">사고외주</p>
-          <p class="shelf-author">홍진기</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">3</span>
-      </li>
-      <li>
-        <span class="shelf-no">08</span>
-        <div class="shelf-body">
-          <p class="shelf-title">기나긴 청춘</p>
-          <p class="shelf-author">장 비야르</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">7</span>
-      </li>
-      <li>
-        <span class="shelf-no">09</span>
-        <div class="shelf-body">
-          <p class="shelf-title">내 방 여행하는 법</p>
-          <p class="shelf-author">크사비에 드 메스트르</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">9</span>
-      </li>
-      <li>
-        <span class="shelf-no">10</span>
-        <div class="shelf-body">
-          <p class="shelf-title">여행의 기술</p>
-          <p class="shelf-author">알랭 드 보통</p>
-        </div>
-        <span class="shelf-dots"></span>
-        <span class="shelf-count">22</span>
-      </li>
-    </ol>
-    <p class="shelf-note">책을 한 권씩 더 읽으며 서가는 계속 늘어납니다.</p>
-
-    <aside class="art-ref">
-      <p class="art-ref-label">Art Reference · 함께 보는 미술 세계관</p>
-      <div>
-        <h3>김물길 〈Art Road / National Art Road〉</h3>
-        <p class="art-ref-sub">673일 · 46개국 · 회화로 남긴 체화된 여행</p>
-        <p class="art-ref-desc">
-          풍경을 사진처럼 복제하는 대신, 여행지에서 느낀 감정과 기억을 초록빛 상상 위에 겹쳐 그린 세계관.
-          AI가 매끈한 풍경 이미지를 만들어 내는 시대에 ‘직접 몸으로 겪은 감정의 기록’이 갖는 힘을 보여줍니다.
-        </p>
-      </div>
-      <a class="btn art-ref-btn" href="https://www.kimmulgil.com/world" target="_blank" rel="noopener">공식 사이트에서 작품 보기 <span class="ar">↗</span></a>
-    </aside>
-  </section>
-
-  <section class="sec">
-    <div class="sec-head">
-      <div class="sec-label"><span>04</span><i>Marginalia</i></div>
-      <h2 class="sec-title">대표 원문 · 원문이 확인된 인용</h2>
-    </div>
-
-    <div class="quotes">
-      <figure class="quote-card wide">
-        <blockquote>
-          “당신은 어디든 자신을 따라다니며 불평할 것이다.”
-        </blockquote>
-        <figcaption>
-          <span>몽테뉴 『에세』</span>
-          <span class="pg">191쪽</span>
-        </figcaption>
-        <p class="q-note">
-          아무리 멀리 가도 결국 자기 자신을 데리고 다닐 수밖에 없다는 스토아적 통찰.
-          62개 기록 전체가 이 명제를 확인하거나 반박하는 방식으로 놓여 있습니다.
-        </p>
-      </figure>
-
-      <figure class="quote-card">
-        <blockquote>“여행의 진정한 가치는 바로 두려움이다.”</blockquote>
-        <figcaption>
-          <span>카뮈 여행산문</span>
-          <span class="pg">92–93쪽</span>
-        </figcaption>
-        <p class="q-note">
-          여행은 방어막을 강제로 해제해 자아를 표면으로 노출시키는 행위. 몽테뉴의 ‘자기 노출’을
-          실존적 위협으로 밀어붙인 급진적 변주입니다.
-        </p>
-      </figure>
-
-      <figure class="quote-card">
-        <blockquote>“여행은 생각의 산파이다.”</blockquote>
-        <figcaption>
-          <span>알랭 드 보통 『여행의 기술』</span>
-          <span class="pg">78쪽</span>
-        </figcaption>
-        <p class="q-note">
-          움직이는 비행기·배·기차만큼 내적 대화를 쉽게 이끌어내는 장소는 드물다. 사고를 AI에
-          맡기는 것과 정반대 방향에서, 이동이 사유의 조건이 됩니다.
-        </p>
-      </figure>
-
-      <figure class="quote-card">
-        <blockquote>“나는 42일간의 내 방 여행을 떠났다가 돌아온 참이다.”</blockquote>
-        <figcaption>
-          <span>메스트르 『내 방 여행하는 법』</span>
-          <span class="pg">11쪽</span>
-        </figcaption>
-        <p class="q-note">
-          방 안의 42일을 여행으로 규정한 서두. 이동하지 않고도 여행일 수 있는가라는 가장 강한
-          반례가 여기서 시작됩니다.
-        </p>
-      </figure>
-
-      <figure class="quote-card">
-        <blockquote>“프랑스인이 된다는 것은 프랑스가 어떤 나라인지 안다는 뜻이니까.”</blockquote>
-        <figcaption>
-          <span>장 비야르 『기나긴 청춘』</span>
-          <span class="pg">63쪽</span>
-        </figcaption>
-        <p class="q-note">
-          16세 청년 전원에게 10일간의 국내 여행을 성인식 겸 법적 의무로 제도화하자는 제안.
-          여행 아카이브가 문학을 넘어 정책의 언어로 확장되는 지점입니다.
-        </p>
-      </figure>
-    </div>
-  </section>
-
-  <div class="next-proj">
-    <p class="np-kicker">Next Project · Coming Soon</p>
-    <p class="np-text">Project 03 · 다음 질문의 서가는 계속 이어집니다</p>
-  </div>
 
   <footer>
-    <span>© 2026 Hani Han</span>
-    <span>AI 시대, 책에서 답을 찾습니다 · Vol. 01 — Why Do We Travel</span>
+    <span>© Hani Han Archive</span>
+    <span>Why We Travel · Why We Connect</span>
   </footer>
 
 </div>
